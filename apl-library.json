@@ -1,20 +1,20 @@
 {
-  "name": "shortid",
-  "package": "shortid",
-  "version": "1.0.0",
-  "title": "مكتبة shortid — مكتبة shortid للغة APL للغة APL",
-  "description": "مكتبة shortid للغة APL. كلمات عربية للغة APL تلف حزمة shortid.",
-  "entry": "shortid_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "shortid"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "shortid"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-shortid"
+ "name": "shortid",
+ "package": "shortid",
+ "version": "1.0.0",
+ "title": "مكتبة shortid للغة APL",
+ "description": "مكتبة shortid للغة APL. كلمات عربية للغة APL تلف حزمة shortid.",
+ "entry": "shortid_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "shortid"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "shortid"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-shortid"
 }
